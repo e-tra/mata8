@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mata8.es/sitemap.xml
+
+# Específico para buscadores importantes
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Bloquear archivos no necesarios para SEO
+Disallow: /_next/
+Disallow: /api/
+Disallow: *.json$
+
+# Permitir archivos importantes
+Allow: /_next/static/
+Allow: /favicon.ico
+Allow: /sitemap.xml
